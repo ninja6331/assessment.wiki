@@ -21,6 +21,12 @@ chrome でしか動作しません。
 - ぶどう
 - みかん
 
+```
+function square(n){
+ return n * n;
+}
+```
+
 1. 1番
 1. 2番
 1. 3番
